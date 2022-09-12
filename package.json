@@ -1,0 +1,14 @@
+{
+  "name": "extended-contract-nodejs",
+  "version": "1.0.0",
+  "main": "extended-contract.js",
+  "dependencies": {
+    "fabric-contract-api": "^2.2.3"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Aayush Thakur",
+  "license": "ISC",
+  "description": ""
+}
