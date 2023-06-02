@@ -1,14 +1,12 @@
 {
-  "name": "extended-contract-nodejs",
+  "name": "fabric-contract-node",
   "version": "1.0.0",
-  "main": "extended-contract.js",
+  "main": "spydra-contract.js",
   "dependencies": {
+    "fabric-common": "^2.2.18",
     "fabric-contract-api": "^2.2.3"
   },
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "Aayush Thakur",
-  "license": "ISC",
-  "description": ""
+  "author": "Spydra",
+  "license": "Apache-2.0",
+  "description": "Spydra Base Contract for Hyperledger Fabric that provides advanced functionalities for any Chaincode"
 }
