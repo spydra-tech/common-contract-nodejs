@@ -5,9 +5,9 @@ import { Utils } from 'fabric-common';
 
 // SpydraContract defines the utility functions that are provided by the Spydra base smart contract for Hyperledger Fabric.
 class SpydraContract extends Contract {
-  constructor(name: string) {
+  /*constructor(name: string) {
     super(name);
-  }
+  }*/
 
   // ReadDataFromQueryString executes a Couch DB rich query and provides paginated response.
   // The function accepts a Couch DB rich query string, the page size for the results and a bookmark.
