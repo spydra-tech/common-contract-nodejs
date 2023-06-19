@@ -4,7 +4,7 @@ import { Contract, Context } from 'fabric-contract-api';
 import { Utils } from 'fabric-common';
 
 // SpydraContract defines the utility functions that are provided by the Spydra base smart contract for Hyperledger Fabric.
-class SpydraContract extends Contract {
+export class SpydraContract extends Contract {
   /*constructor(name: string) {
     super(name);
   }*/
@@ -34,4 +34,4 @@ class SpydraContract extends Contract {
   }
 }
 
-module.exports = SpydraContract;
+//module.exports = SpydraContract;
