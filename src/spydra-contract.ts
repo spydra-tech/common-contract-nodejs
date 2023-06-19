@@ -4,7 +4,7 @@ import { Contract, Context } from 'fabric-contract-api';
 import { Utils } from 'fabric-common';
 
 // SpydraContract defines the utility functions that are provided by the Spydra base smart contract for Hyperledger Fabric.
-export default class SpydraContract extends Contract {
+class SpydraContract extends Contract {
   constructor(name: string) {
     super(name);
   }
@@ -21,9 +21,7 @@ export default class SpydraContract extends Contract {
       for await (const queryRecord of queryResponse) queryData.push(queryRecord.value.toString('utf8'));
 
       response.records = queryData;
-      if (queryResponse.metadata.fetchedRecordsCount > 0) {
-        response.count = queryResponse.metadata.fetchedRecordsCount;
-      }
+      response.count = queryResponse.metadata.fetchedRecordsCount;
       if (queryResponse.metadata.fetchedRecordsCount >= pageSize) {
         response.bookmark = queryResponse.metadata.bookmark;
       }
@@ -35,3 +33,5 @@ export default class SpydraContract extends Contract {
     return response;
   }
 }
+
+module.exports = SpydraContract;

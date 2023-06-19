@@ -1,5 +1,5 @@
 {
-  "name": "fabric-contract-node",
+  "name": "spydra-fabric-contract-node",
   "version": "1.0.0",
   "publisher": "Spydra",
   "main": "lib/spydra-contract.js",
