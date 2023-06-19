@@ -11,7 +11,7 @@ class SpydraContract extends Contract {
 
   // ReadDataFromQueryString executes a Couch DB rich query and provides paginated response.
   // The function accepts a Couch DB rich query string, the page size for the results and a bookmark.
-  async readDataFromQueryString(ctx: Context, queryString: string, pageSize: number, bookmark: string) {
+  async ReadDataFromQueryString(ctx: Context, queryString: string, pageSize: number, bookmark: string) {
     const logger = Utils.getLogger('BaseContract');
 
     const queryData = [];
